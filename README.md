@@ -7,6 +7,8 @@ A 2D side-view **shooter game written in C++ with SFML**. You play a lone surviv
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-2022-5C2D91?logo=visualstudio&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)
 
+![Last Stand gameplay](demo/preview.webp)
+
 ---
 
 ## Gameplay
